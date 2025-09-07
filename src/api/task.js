@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BASE_API_URL = "http://localhost:3000/api/tasks"
+const BASE_API_URL = "https://personal-task-manager-back-end.vercel.app/api/tasks"
 
 export const fetchAllTasks = async (token) => {
     try {

@@ -1,7 +1,7 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
 import axios from "axios";
 
-const BASE_API_URL = "http://localhost:3000/api/auth"
+const BASE_API_URL = "https://personal-task-manager-back-end.vercel.app/api/auth"
 
 export const signIn = createAsyncThunk("signIn", async (credentials, { rejectWithValue }) => {
     try {                      
